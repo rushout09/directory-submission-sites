@@ -61,6 +61,7 @@
 | Dev Hunt | 56 | http://devhunt.org/login | Paid |
 | SaaS AI Tools | 56 | http://saasaitools.com/join | Free |
 | TechDirectory | 56 | http://techdirectory.io/get-listed | Free |
+| RankInPublic | 55 | https://rankinpublic.xyz/agents | Free |
 | Startupxplore | 55 | http://startupxplore.com/ | Free |
 | FiveTaco | 54 | http://fivetaco.com/submit | Free |
 | AppAgg | 52 | http://appagg.com/ | Free |
