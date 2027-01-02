@@ -289,3 +289,4 @@
 | [LinkDR](https://linkdr.com/)'s Backlink Directory Submission Service | 150 | $350 | ₹30,000 |
 | [Listing Bott](https://listingbott.com/) | 100 | $500 | ₹45,000 |
 | [Quicklisting](https://quicklist.ing/) | 100 | $350 | ₹30,000 |
+| [SponsorRadar](https://www.sponsorradar.io) | Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking | Free | Podcast & Newsletter Sponsorships |
